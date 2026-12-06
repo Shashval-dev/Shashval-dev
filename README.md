@@ -5,4 +5,4 @@ Computer Science undergrad at **SRM Institute of Science and Technology**, focus
 - 🔭 **Currently building:** Local-first Android productivity tools & core DSA implementations
 - 💻 **Languages:** Java, C, C++, Kotlin
 - 🛠️ **Tools & Platforms:** Git, Linux, Android Studio, CircuitVerse
-- 🧩 **Problem Solving:** Practicing DSA on [LeetCode]((https://leetcode.com/u/PdUqDwTmBm/))
+- 🧩 **Problem Solving:** Practicing DSA on [LeetCode](https://leetcode.com/u/PdUqDwTmBm/)
